@@ -1,0 +1,18 @@
+All of these images can be imported into the java application to explore further!
+
+Simply click File > Import image, then browse to the saved image location and open. The graph will automatically update to be in the same position as seen in the image. 
+
+<sub>(note, custom color pallets are not yet supported in image importing/exporting)</sub>
+
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/1562024550239_image_000.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/gradient_000.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/resolution_000.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/the%20pride%20devil_000.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/image_000.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/image_001.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/image_002.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/image_003.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/image_004.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/image_005.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/image_006.png)
+![image](https://github.com/C-Glick/Mandelbrot-set/blob/master/demo/image_007.png)
