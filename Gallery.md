@@ -1,6 +1,6 @@
 All of these images can be imported into the java application to explore further!
 
-Simply click File > Import image, then browse to the saved image location and open. The graph will automatically update to be in the same position as seen in the image. 
+Save the image locally, open the Mandelbrot set viewer, click File > Import image, then browse to the saved image location and open. The graph will automatically update to be in the same position as seen in the image. 
 
 <sub>(note, custom color palettes are not yet supported in image importing/exporting)</sub>
 
